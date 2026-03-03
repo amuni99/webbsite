@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vår meny - Bella Notte italiensk restaurang">
+    <meta name="keywords" content="meny, italiensk mat, pizza, pasta">
+
+    <title>Meny - Bella Notte</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>Bella Notte</h1>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Hem</a></li>
+                <li><a href="meny.html" class="active">Meny</a></li>
+                <li><a href="bokning.html">Bordsbokning</a></li>
+                <li><a href="hemkorning.html">Hemkörning</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Meny Section -->
+    <section class="menu-section">
+        <div class="container">
+            <h1>Vår Meny</h1>
+
+            <!-- Filter -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Alla</button>
+                <button class="filter-btn" data-filter="forratters">Förrätter</button>
+                <button class="filter-btn" data-filter="huvudratters">Huvudrätter</button>
+                <button class="filter-btn" data-filter="desserter">Desserter</button>
+                <button class="filter-btn" data-filter="drycker">Drycker</button>
+            </div>
+
+            <!-- Meny Items -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Förrätter -->
+                <div class="menu-item" data-category="forratters">
+                    <img src="../assets/images/bruschetta-al-pomodoro-recipe-500x375.jpg" alt="Bruschetta">
+                    <h3>Bruschetta al Pomodoro</h3>
+                    <p>Toastade brödbitar med färska tomater, basilika och olivolja</p>
+                    <span class="price">89 kr</span>
+                </div>
+
+                <div class="menu-item" data-category="forratters">
+                <img src="../assets/images/caprese-salad-recipe-2-664ceea357d6f.avif" alt="">
+                    <h3>Caprese Salad</h3>
+                    <p>Mozzarella, tomater, basilika och balsamico</p>
+                    <span class="price">95 kr</span>
+                </div>
+
+                <!-- Huvudrätter - Pasta -->
+                <div class="menu-item" data-category="huvudratters">
+                    <img src="../assets/images/spaghetti.carbonara.jpg" alt="Carbonara">
+                    <h3>Spaghetti Carbonara</h3>
+                    <p>Klassisk recept med ägg, bacon, pecorino romano</p>
+                    <span class="price">165 kr</span>
+                </div>
+
+                <div class="menu-item" data-category="huvudratters">
+                    <img src="../assets/images/l-intro-1662064307.jpg" alt="Lasagna">
+                    <h3>Lasagna Bolognese</h3>
+                    <p>Flera lager av nudlar, köttfärssås och béchamel</p>
+                    <span class="price">175 kr</span>
+                </div>
+
+                <!-- Huvudrätter - Pizza -->
+                <div class="menu-item" data-category="huvudratters">
+                    <img src="../assets/images/margherita.jpg" alt="Margherita">
+                    <h3>Pizza Margherita</h3>
+                    <p>Tomatsås, mozzarella, färsk basilika</p>
+                    <span class="price">155 kr</span>
+                </div>
+
+                <div class="menu-item" data-category="huvudratters">
+                    <img src="../assets/images/fetch-proxy (1).webp" alt="Pepperoni">
+                    <h3>Pizza Pepperoni</h3>
+                    <p>Kryddig pepperoni och smält ost</p>
+                    <span class="price">165 kr</span>
+                </div>
+
+                <div class="menu-item" data-category="huvudratters">
+                    <img src="../assets/images/veg.jpg" alt="Vegetarisk">
+                    <h3>Pizza Vegetarisk</h3>
+                    <p>Färska grönsaker, tomatsås och mozzarella</p>
+                    <span class="price">159 kr</span>
+                </div>
+
+                <!-- Desserter -->
+                <div class="menu-item" data-category="desserter">
+                    <img src="../assets/images/l-intro-1662064307.jpg" alt="Tiramisu">
+                    <h3>Tiramisu</h3>
+                    <p>Italiensk klassiker med mascarpone, kaffé och kakao</p>
+                    <span class="price">75 kr</span>
+                </div>
+
+                <div class="menu-item" data-category="desserter">
+                    <img src="../assets/images/Panna-cotta_8-close-up.webp" alt="Panna Cotta">
+                    <h3>Panna Cotta</h3>
+                    <p>Krämig italiensk dessert med bärtopping</p>
+                    <span class="price">69 kr</span>
+                </div>
+
+                <!-- Drycker -->
+                
+
+                <div class="menu-item" data-category="drycker">
+                    <img src="../assets/images/How-to-Make-Better-Espresso-Drinks-at-Home-FT-BLOG0625-02-9b5566c8584e4e9f97bd460d92cb4ab6.jpg" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Autentisk italiensk espresso</p>
+                    <span class="price">25 kr</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Allergener -->
+    <section class="allergens">
+        <div class="container">
+           
+           
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bella Notte. Alla rättigheter förbehållna.</p>
+    
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/menu-filter.js"></script>
+</body>
+
+</html>

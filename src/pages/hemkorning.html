@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beställ mat för hemkörning från Bella Notte">
+
+    <title>Hemkörning & Take-away - Bella Notte</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>Bella Notte</h1>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Hem</a></li>
+                <li><a href="meny.html">Meny</a></li>
+                <li><a href="bokning.html">Bordsbokning</a></li>
+                <li><a href="hemkorning.html" class="active">Hemkörning</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Order Section -->
+    <section class="order-section">
+        <div class="container">
+            <h1>Hemkörning & Take-Away</h1>
+            <p class="section-subtitle">Beställ italiensk mat direkt hem till dig</p>
+
+            <div class="order-container">
+                <!-- Meny för beställning -->
+                <div class="order-menu">
+                    <h2>Välj Dina Rätter</h2>
+                    <div class="menu-categories">
+                        <div class="category">
+                            <h3>Pasta</h3>
+                            <div class="menu-items-small">
+                                <div class="order-item">
+                                    <span class="item-name">Spaghetti Carbonara</span>
+                                    <span class="item-price">150 kr</span>
+                                    <button class="add-to-cart" data-item="carbonara" data-price="150">+</button>
+                                </div>
+                                <div class="order-item">
+                                    <span class="item-name">Lasagna Bolognese</span>
+                                    <span class="item-price">160 kr</span>
+                                    <button class="add-to-cart" data-item="lasagna" data-price="160">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="category">
+                            <h3>Pizza</h3>
+                            <div class="menu-items-small">
+                                <div class="order-item">
+                                    <span class="item-name">Pizza Margarita</span>
+                                    <span class="item-price">140 kr</span>
+                                    <button class="add-to-cart" data-item="margarita" data-price="140">+</button>
+                                </div>
+                                <div class="order-item">
+                                    <span class="item-name">Pizza Quattro Formaggi</span>
+                                    <span class="item-price">170 kr</span>
+                                    <button class="add-to-cart" data-item="quattro" data-price="170">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="category">
+                            <h3>Desserter</h3>
+                            <div class="menu-items-small">
+                                <div class="order-item">
+                                    <span class="item-name">Tiramisu</span>
+                                    <span class="item-price">60 kr</span>
+                                    <button class="add-to-cart" data-item="tiramisu" data-price="60">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kundvagn och Order Form -->
+                <div class="order-sidebar">
+                    <!-- Kundvagn -->
+                    <div class="cart">
+                        <h3>Din Beställning</h3>
+                        <div class="cart-items" id="cartItems">
+                            <p class="empty-cart">Kundvagn är tom</p>
+                        </div>
+                        <div class="cart-summary">
+                            <div class="summary-row">
+                                <span>Subtotal:</span>
+                                <span id="subtotal">0 kr</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Leverans:</span>
+                                <span id="delivery">0 kr</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total:</span>
+                                <span id="total">0 kr</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order Form -->
+                    <form class="order-form" id="orderForm">
+                        <h3>Din Information</h3>
+
+                        <div class="form-group">
+                            <label for="order-name">Namn *</label>
+                            <input type="text" id="order-name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-email">E-post *</label>
+                            <input type="email" id="order-email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-phone">Telefon *</label>
+                            <input type="tel" id="order-phone" name="phone" required>
+                        </div>
+
+                        <h3>Leverans</h3>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="radio" name="delivery-type" value="delivery" checked> Hemkörning
+                            </label>
+                            <label>
+                                <input type="radio" name="delivery-type" value="pickup"> Hämtning
+                            </label>
+                        </div>
+
+                        <div class="form-group" id="addressGroup">
+                            <label for="order-address">Adress *</label>
+                            <input type="text" id="order-address" name="address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-comment">Meddelande (valfritt)</label>
+                            <textarea id="order-comment" name="comment" rows="3"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="submitOrder">Bekräfta Beställning</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bella Notte. Alla rättigheter förbehållna.</p>
+            <p>Personuppgifter behandlas enligt vår <a href="#">Sekretesspolicy</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+
+</html>

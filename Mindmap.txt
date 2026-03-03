@@ -1,0 +1,17 @@
+En hemsida till en Italiens resturang. GPT får hitta på ett bra namn.
+
+Sidor som krävs
+- Välkomstsida
+- Meny
+- Bordsbokning
+- Hemkörning
+
+Färgtema
+Färgerna ska var azure och vit
+
+Typsnitt
+Ska vara av en modern san serif.
+
+
+Den ska vara mobil anpassad
+

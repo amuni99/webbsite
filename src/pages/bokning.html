@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boka bord på Bella Notte italiensk restaurang">
+
+    <title>Bordsbokning - Bella Notte</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>Bella Notte</h1>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Hem</a></li>
+                <li><a href="meny.html">Meny</a></li>
+                <li><a href="bokning.html" class="active">Bordsbokning</a></li>
+                <li><a href="hemkorning.html">Hemkörning</a></li>
+                <img src="bokning.html" alt="">
+                <img src="bokning.html" alt="">
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <h1>Boka Bord</h1>
+            <p class="section-subtitle">Vi ser fram emot att ta emot dig!</p>
+
+            <div class="booking-container">
+                <form class="booking-form" id="bookingForm">
+                    <!-- Personlig Information -->
+                    <fieldset>
+                        <legend>Dina Uppgifter</legend>
+
+                        <div class="form-group">
+                            <label for="name">Namn *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-post *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefonnummer *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </fieldset>
+
+                    <!-- Bokningsdetaljer -->
+                    <fieldset>
+                        <legend>Bokningsdetaljer</legend>
+
+                        <div class="form-group">
+                            <label for="date">Datum *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Tid *</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Antal Gäster *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Välj antal</option>
+                                <option value="1">1 gäst</option>
+                                <option value="2">2 gäster</option>
+                                <option value="3">3 gäster</option>
+                                <option value="4">4 gäster</option>
+                                <option value="5">5 gäster</option>
+                                <option value="6">6 gäster</option>
+                                <option value="7">7 gäster</option>
+                                <option value="8">8+ gäster</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <!-- Särskilda Önskemål -->
+                    <fieldset>
+                        <legend>Särskilda Önskemål (Valfritt)</legend>
+
+                        <div class="form-group">
+                            <label for="comment">Meddelande</label>
+                            <textarea id="comment" name="comment" rows="4"
+                                placeholder="T.ex. högtidsökning, allergi, etc."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <label for="agree">Jag samtycker till att mina uppgifter sparas för bokningsbekräftelse
+                                *</label>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn btn-primary">Bekräfta Bokning</button>
+                </form>
+
+                <!-- Bokningsinfo -->
+                <div class="booking-info">
+                    <h3>Viktig Information</h3>
+                    <ul>
+                        <li>Bokningsbekräftelse skickas till din e-post</li>
+                        <li>Du kan ändra din bokning upp till 24 timmar innan</li>
+                        <li>Vid avbokelse, meddela oss minst 2 timmar innan</li>
+                        <li>Vi reserverar bordet i 15 minuter</li>
+                        <li>Vid fler än 8 gäster, kontakta oss direkt på 08-123 45 67</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bella Notte. Alla rättigheter förbehållna.</p>
+            <p>Personuppgifter behandlas enligt vår <a href="#">Sekretesspolicy</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/booking.js"></script>
+</body>
+
+</html>
